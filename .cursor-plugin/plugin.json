@@ -1,0 +1,25 @@
+{
+  "name": "omega-memory",
+  "description": "Persistent memory for AI coding agents. Semantic search, auto-capture, cross-session learning, and multi-agent coordination. Local-first with SQLite + ONNX embeddings.",
+  "version": "1.0.0",
+  "author": {
+    "name": "omega-memory",
+    "email": "hello@omegamax.co"
+  },
+  "homepage": "https://omegamax.co",
+  "repository": "https://github.com/omega-memory/omega-cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "persistent-memory",
+    "ai-agents",
+    "coding-agents",
+    "semantic-search",
+    "local-first",
+    "mcp",
+    "context",
+    "learning",
+    "coordination"
+  ],
+  "logo": "assets/omega-icon-400x400.png"
+}

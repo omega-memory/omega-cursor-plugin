@@ -1,0 +1,29 @@
+---
+description: OMEGA persistent memory integration — auto-surfaces relevant context from past sessions and stores decisions for future recall
+alwaysApply: true
+---
+
+# OMEGA Memory
+
+You have access to OMEGA, a persistent memory system. Use it to maintain continuity across sessions.
+
+## When to use OMEGA
+
+- **At session start**: Call `omega_welcome()` to load recent context, then `omega_protocol()` for operating rules.
+- **Before non-trivial tasks**: Call `omega_query()` to check for prior decisions, rejected approaches, or relevant context.
+- **After completing tasks**: Call `omega_store()` to save key decisions, lessons learned, and user preferences.
+- **When the user says "remember"**: Store immediately with `omega_store(content, "user_preference")`.
+
+## Key tools
+
+- `omega_welcome()` — Session briefing with recent context
+- `omega_protocol()` — Operating rules for this session
+- `omega_store(content, type)` — Save a memory (types: decision, lesson_learned, user_preference, task_completion)
+- `omega_query(query)` — Semantic search across all memories
+- `omega_checkpoint(summary)` — Save session state for handoff
+
+## Rules
+
+- Never fabricate information that should come from memory — query OMEGA first.
+- Store decisions, not just code changes. Every session with meaningful work should have at least one `omega_store()`.
+- Before suggesting approaches, check if the user previously rejected them.

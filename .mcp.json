@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "omega": {
+      "command": "python3.11",
+      "args": ["-m", "omega", "serve"],
+      "env": {}
+    }
+  }
+}
